@@ -114,7 +114,6 @@ int main(int argc, char* argv[]){
     XMapWindow(d, w);
 
     bool mustClose = false;
-    bool mustGoOn = true;
     while(!mustClose){
     // Boucle d'événements
                     
@@ -171,7 +170,6 @@ int main(int argc, char* argv[]){
             }
         }
         }
-        mustGoOn = false;
         //std::cout << "333333333333333333333333333333333333333333333333333333333" << std::endl;
                     
         if (XPending(d)){
